@@ -1,0 +1,11 @@
+print("=== Synaty One: New Order ===")
+customer = input("Customer name: ")
+model = input("Bus model: ")
+quantity = int(input("Number of buses: "))
+price = int(input("Price per bus (Rs): "))
+total = quantity * price
+print("--- Order Summary ---")
+print("Customer:", customer)
+print("Model:", model)
+print("Buses:", quantity)
+print("Total amount: Rs", total)

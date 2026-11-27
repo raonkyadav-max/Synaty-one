@@ -1,1 +1,1 @@
-# Synaty-one
+# Synaty-one code main.py
